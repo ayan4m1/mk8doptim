@@ -16,7 +16,12 @@ import LoadingSpinner from '../components/LoadingSpinner';
 
 export default function IndexPage() {
   const { loading, bodies, drivers, gliders, tires } = useMarioKartData();
-  const [builds, setBuilds] = useState<EquivalentBuilds>();
+  const [builds, setBuilds] = useState<EquivalentBuilds>({
+    bodies: [],
+    drivers: [],
+    gliders: [],
+    tires: []
+  });
 
   const handleOptimize = useCallback(
     (mode: string, weights?: StatMapping) => {
@@ -73,11 +78,7 @@ export default function IndexPage() {
     <Fragment>
       <title>mk8doptim - Build Optimizer</title>
       <OptimizeForm onSubmit={handleOptimize} />
-      {Boolean(builds) && (
-        <BuildResult
-          builds={builds ?? { bodies: [], drivers: [], gliders: [], tires: [] }}
-        />
-      )}
+      {Boolean(builds) && <BuildResult builds={builds} />}
     </Fragment>
   );
 }
