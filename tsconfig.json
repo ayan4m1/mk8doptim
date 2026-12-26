@@ -1,14 +1,11 @@
 {
   "compilerOptions": {
-    "allowSyntheticDefaultImports": true,
-    "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "node",
     "jsx": "react-jsx",
     "rootDir": "./",
     "outDir": "dist",
-    "target": "esnext",
-    "ignoreDeprecations": "6.0"
+    "target": "esnext"
   },
   "include": ["src/**/*.ts", "src/**/*.tsx", "index.d.ts"]
 }
