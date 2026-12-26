@@ -9,8 +9,8 @@ export default function Header() {
       <Container fluid="sm">
         <Navbar.Brand>
           <Nav.Link as={Link} to="/">
-            <FontAwesomeIcon fixedWidth icon={faSortAmountAsc} size="lg" />{' '}
-            Mario Kart 8 Deluxe Optimizer
+            <FontAwesomeIcon icon={faSortAmountAsc} size="lg" /> Mario Kart 8
+            Deluxe Optimizer
           </Nav.Link>
         </Navbar.Brand>
       </Container>
